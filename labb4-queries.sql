@@ -67,7 +67,7 @@ GO
 EXEC dbo.get_student_by_id @StudentId = 1;
 
 -- 7. Add a grade using the procedure in labb4-objects.sql; replace the IDs before running.
--- EXEC dbo.add_grade @StudentId = 1, @CourseId = 1, @TeacherId = 1, @Mark = 'A';
+EXEC dbo.add_grade @StudentId = 1, @CourseId = 5, @TeacherId = 1, @Mark = 'A';
 GO
 
 -- Extra 1. Show a student, their class, its lesson teachers, and grades with the teachers who gave them.
